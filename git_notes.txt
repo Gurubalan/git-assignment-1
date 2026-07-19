@@ -9,3 +9,13 @@ Common Commands:
 - git status
 - git add
 - git commit
+
+Git Branching
+
+A branch allows developers to work on new features without affecting the main branch.
+
+Useful Commands:
+- git branch
+- git checkout
+- git switch
+- git merge
