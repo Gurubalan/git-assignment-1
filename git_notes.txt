@@ -1,0 +1,11 @@
+Introduction to Git
+
+Git is a distributed version control system.
+It helps developers track changes in source code.
+Git supports branching, merging, and collaboration.
+
+Common Commands:
+- git init
+- git status
+- git add
+- git commit
