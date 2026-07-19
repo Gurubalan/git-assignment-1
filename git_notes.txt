@@ -19,3 +19,18 @@ Useful Commands:
 - git checkout
 - git switch
 - git merge
+
+Working with Remote Repositories
+
+Remote repositories allow multiple developers to collaborate.
+
+Common Commands:
+- git remote add origin <url>
+- git push origin main
+- git pull origin main
+- git fetch origin
+
+Best Practices:
+- Commit often.
+- Write meaningful commit messages.
+- Pull before pushing.
